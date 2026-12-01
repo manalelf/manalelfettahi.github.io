@@ -1,39 +1,437 @@
-<section class="about" id="about">
-
+<!DOCTYPE html>
+<html lang="fr">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>
+   Manal El Fettahi — Portfolio
+  </title>
+  <style>
+   *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;background:#f5f5f3;color:#111;font:16px/1.55 Arial,sans-serif}a{color:inherit}header{position:sticky;top:0;z-index:5;background:#f5f5f3f5;border-bottom:1px solid #ccc;display:flex;justify-content:space-between;align-items:center;padding:18px 6vw;gap:15px}nav{display:flex;gap:22px;flex-wrap:wrap}nav a{text-decoration:none;font-size:12px;text-transform:uppercase;letter-spacing:1px}nav a:hover{text-decoration:underline}.brand{font-weight:900;text-decoration:none}.wrap{max-width:1250px;margin:auto;padding:0 6vw}section{padding:90px 0;border-bottom:1px solid #bbb}.kicker,.meta{font-size:12px;letter-spacing:2px;text-transform:uppercase}.hero{min-height:77vh;position:relative;display:grid;grid-template-columns:1fr 1.5fr;align-items:center;gap:0}.hero h1{font-size:clamp(72px,15vw,210px);line-height:.77;letter-spacing:-.095em;margin:0 0 30px -5vw;position:relative;font-weight:950}.hero small{display:block;font-size:15px;letter-spacing:1px;line-height:1.6}.cover-art{height:clamp(230px,39vw,510px);width:100%;background:#ddd;position:relative;overflow:hidden}.cover-art svg{height:100%;width:100%}.cover-art:after{content:'VISION / IMAGE / INTELLIGENCE';position:absolute;bottom:12px;left:12px;font:10px monospace;letter-spacing:1px}.year{position:absolute;bottom:20px;right:0;font-size:12px;text-align:right}.section-title{font-size:clamp(48px,8vw,112px);font-weight:950;letter-spacing:-.075em;line-height:.92;margin:0 0 45px}.about{display:grid;grid-template-columns:1fr 1fr;gap:8vw;align-items:center}.about p{max-width:520px;font-size:19px}.toc{display:grid;grid-template-columns:1fr 1fr;gap:40px}.toc a{display:flex;justify-content:space-between;text-decoration:none;border-top:1px solid #aaa;padding:15px 0;font-size:18px}.toc a:hover{padding-left:8px}.project{padding:75px 0;border-bottom:1px solid #bbb}.project h3{font-size:clamp(36px,6.2vw,83px);line-height:.95;letter-spacing:-.065em;margin:12px 0 30px;text-transform:uppercase}.project-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:6vw;align-items:start}.project:nth-of-type(even) .project-grid{grid-template-columns:1fr 1.2fr}.project:nth-of-type(even) .media{order:2}.media{display:grid;grid-template-columns:1fr 0.6fr;gap:12px;align-items:start}.frame{background:#e2e2df;min-height:240px;display:grid;place-items:center;position:relative;overflow:hidden}.frame:nth-child(2){margin-top:85px;min-height:185px}.frame svg{width:90%;height:auto}.frame img{width:100%;height:auto;display:block}.frame-label{font:10px monospace;text-transform:uppercase;position:absolute;bottom:8px;left:8px;background:#e2e2df;padding:3px}.info p{margin:0 0 18px}.info h4{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;margin:24px 0 6px}.metric{font-size:clamp(42px,6vw,80px);line-height:1;font-weight:900;letter-spacing:-.07em}.note{font-size:12px;color:#555}.skills{display:flex;flex-wrap:wrap;gap:12px}.skills span{border:1px solid #999;padding:8px 13px}.contact{background:#111;color:#fff;padding:70px 6vw}.contact .wrap{padding:0}.contact a{display:inline-block;margin-top:12px}.contact p{max-width:600px}.contact .section-title{margin-bottom:20px}@media(max-width:700px){header{position:static;align-items:flex-start}nav{gap:9px}nav a{font-size:10px}.hero{min-height:65vh;grid-template-columns:1fr 1.2fr}.hero h1{font-size:clamp(54px,16vw,105px);margin-left:-8vw}.hero small{font-size:11px}.cover-art{height:260px}.about,.toc,.project-grid,.project:nth-of-type(even) .project-grid{grid-template-columns:1fr;gap:24px}.project:nth-of-type(even) .media{order:0}section,.project{padding:50px 0}.frame{min-height:160px}.frame:nth-child(2){min-height:120px;margin-top:35px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}figure{margin:0}figure img{display:block;width:100%;height:auto}figcaption{font-size:11px;margin-top:6px;color:#555}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:18px}.gallery figure:nth-child(even){margin-top:42px}table{width:100%;border-collapse:collapse;font-size:13px;margin:20px 0}th,td{text-align:left;padding:10px 5px;border-bottom:1px solid #bbb}.diagram{display:block}.schematic{display:grid;gap:10px;background:#e6e6e3;padding:35px;text-align:center}.schematic span{border:1px solid #888;padding:16px;background:#f5f5f3}.schematic b{font-size:22px}.project:nth-of-type(even) .media{order:2}@media(max-width:700px){.project:nth-of-type(even) .media{order:0}.gallery{gap:10px}.gallery figure:nth-child(even){margin-top:20px}}
+.about{grid-template-columns:1.15fr 1fr;gap:clamp(28px,6vw,90px);align-items:end}.about-portrait{position:relative;min-width:0}.about-portrait .section-title{position:relative;z-index:2;margin:16px 0 0;font-size:clamp(48px,8.5vw,120px);line-height:.91;letter-spacing:-.075em;white-space:nowrap}.about-portrait .portrait{width:63%;max-width:340px;margin:-12px 0 0 24%;position:relative;z-index:1;overflow:hidden;background:#dededb;aspect-ratio:3/4}.about-portrait .portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;filter:none;display:block}.about-copy{padding-bottom:clamp(10px,4vw,60px);min-width:0}.about-copy>strong{font-size:clamp(18px,2.2vw,27px)}.about-copy p{font-size:clamp(16px,1.8vw,22px);margin:14px 0;line-height:1.55}@media(max-width:700px){.about{grid-template-columns:1fr;gap:24px}.about-portrait .section-title{font-size:clamp(48px,13vw,96px)}.about-portrait .portrait{max-width:290px;width:62%;margin-left:24%}.about-copy{padding-bottom:0}}
+  </style>
+ </head>
+ <body>
+  <header>
+   <a class="brand" href="#home">
+    ME / 2024–2026
+   </a>
+   <nav>
+    <a href="#about">
+     Présentation
+    </a>
+    <a href="#projects">
+     Projets
+    </a>
+    <a href="#skills">
+     Compétences
+    </a>
+    <a href="#contact">
+     Contact
+    </a>
+   </nav>
+  </header>
+  <main class="wrap">
+   <section class="hero" id="home">
+    <div class="cover-art">
+     <svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 300 420">
+      <defs>
+       <pattern height="19" id="grid" patternunits="userSpaceOnUse" width="19">
+        <path d="M19 0H0V19" fill="none" stroke="#aaa" stroke-width=".6">
+        </path>
+       </pattern>
+      </defs>
+      <rect fill="url(#grid)" height="420" width="300">
+      </rect>
+      <g fill="none" stroke="#333" stroke-width="1.2">
+       <ellipse cx="150" cy="205" rx="115" ry="64" transform="rotate(-35 150 205)">
+       </ellipse>
+       <ellipse cx="150" cy="205" rx="115" ry="64" transform="rotate(35 150 205)">
+       </ellipse>
+       <ellipse cx="150" cy="205" rx="65" ry="115">
+       </ellipse>
+       <circle cx="150" cy="205" r="93">
+       </circle>
+       <path d="M0 205H300M150 0V420" stroke-dasharray="3 6">
+       </path>
+      </g>
+      <circle cx="150" cy="205" fill="#111" r="9">
+      </circle>
+     </svg>
+    </div>
+    <div>
+     <div class="kicker">
+      Computer vision &amp; intelligence artificielle
+     </div>
+     <h1>
+      PORT-
+      <br/>
+      FOLIO
+     </h1>
+     <small>
+      MANAL EL FETTAHI
+      <br/>
+      Élève-ingénieure · Image &amp; IA
+     </small>
+    </div>
+    <div class="year">
+     TÉLÉCOM SAINT-ÉTIENNE × ENSA TANGER
+     <br/>
+     2024–2026
+    </div>
+   </section>
+   <section class="toc">
+    <h2 class="section-title">
+     SOM-
+     <br/>
+     MAIRE.
+    </h2>
+    <div>
+     <a href="#about">
+      Présentation
+      <span>
+       01 ↗
+      </span>
+     </a>
+     <a href="#projects">
+      Projets sélectionnés
+      <span>
+       02 ↗
+      </span>
+     </a>
+     <a href="#skills">
+      Compétences &amp; aspirations
+      <span>
+       03 ↗
+      </span>
+     </a>
+     <a href="#contact">
+      Contact
+      <span>
+       04 ↗
+      </span>
+     </a>
+    </div>
+   </section>
+   <section class="about" id="about">
     <div class="about-portrait">
-
-        <div class="kicker">
-            01 / Présentation
-        </div>
-
-        <h2 class="section-title">
-            QUI SUIS-<br>JE ?
-        </h2>
-
-        <figure class="portrait">
-            <img src="images/portrait.jpg"
-                 alt="Portrait de Manal El Fettahi">
-        </figure>
-
+     <div class="kicker">
+      01 / Présentation
+     </div>
+     <h2 class="section-title">
+      QUI SUIS-
+      <br/>
+      JE ?
+     </h2>
+     <figure class="portrait">
+      <img alt="Portrait de Manal El Fettahi" src="images/portrait.jpg"/>
+     </figure>
     </div>
-
     <div class="about-copy">
-
-        <strong>MANAL EL FETTAHI</strong>
-
-        <p>
-            Élève-ingénieure en double diplôme
-            à Télécom Saint-Étienne et à l’ENSA Tanger,
-            spécialisée en traitement d’images,
-            vision par ordinateur et intelligence artificielle.
-        </p>
-
-        <p>
-            Je m’intéresse à la conception d’algorithmes,
-            à l’expérimentation et à l’analyse de résultats
-            pour résoudre des problèmes de vision.
-        </p>
-
+     <strong>
+      MANAL EL FETTAHI
+     </strong>
+     <p>
+      Élève-ingénieure en double diplôme à Télécom Saint-Étienne et à l’ENSA Tanger, spécialisée en traitement d’images, vision par ordinateur et intelligence artificielle.
+     </p>
+     <p>
+      Je m’intéresse à la conception d’algorithmes, à l’expérimentation et à l’analyse de résultats pour résoudre des problèmes de vision.
+     </p>
     </div>
-
-</section>
+   </section>
+   <section id="projects">
+    <div class="kicker">
+     02 / Travaux sélectionnés
+    </div>
+    <h2 class="section-title">
+     MES
+     <br/>
+     PROJETS.
+    </h2>
+    <article class="project">
+     <div class="meta">
+      01 / Vision par ordinateur · 2026
+     </div>
+     <h3>
+      Détection de
+      <br/>
+      bouées cardinales.
+     </h3>
+     <div class="project-grid">
+      <div class="gallery">
+       <figure>
+        <img alt="Approche classique — Nord" loading="lazy" src="images/classique-nord.jpg"/>
+        <figcaption>
+         Approche classique — Nord
+        </figcaption>
+       </figure>
+       <figure>
+        <img alt="Machine Learning — Nord" loading="lazy" src="images/ml-nord.jpg"/>
+        <figcaption>
+         Machine Learning — Nord
+        </figcaption>
+       </figure>
+       <figure>
+        <img alt="YOLOv8s — Nord" loading="lazy" src="images/yolo-nord.jpg"/>
+        <figcaption>
+         YOLOv8s — Nord
+        </figcaption>
+       </figure>
+       <figure>
+        <img alt="YOLOv8s — Sud" loading="lazy" src="images/yolo-sud.jpg"/>
+        <figcaption>
+         YOLOv8s — Sud
+        </figcaption>
+       </figure>
+      </div>
+      <div class="info">
+       <h4>
+        Objectif
+       </h4>
+       <p>
+        Détecter et classifier les bouées cardinales (Nord, Sud, Est, Ouest) dans des images maritimes. Le jeu de données comporte 168 images.
+       </p>
+       <h4>
+        Méthodologie
+       </h4>
+       <p>
+        Comparaison de trois pipelines : segmentation HSV ; détection par fenêtre glissante HOG + SVM et classification par descripteur HSV + SVM ; détection et classification avec YOLOv8s.
+       </p>
+       <div class="metric">
+        91,40 %
+       </div>
+       <p class="note">
+        F1-score pondéré de classification — YOLOv8s
+       </p>
+       <table>
+        <thead>
+         <tr>
+          <th>
+           Approche
+          </th>
+          <th>
+           IoU moyen
+          </th>
+          <th>
+           F1
+          </th>
+         </tr>
+        </thead>
+        <tbody>
+         <tr>
+          <td>
+           Classique
+          </td>
+          <td>
+           51,08 %
+          </td>
+          <td>
+           65,39 %
+          </td>
+         </tr>
+         <tr>
+          <td>
+           ML
+          </td>
+          <td>
+           50,8 %
+          </td>
+          <td>
+           95 %
+          </td>
+         </tr>
+         <tr>
+          <td>
+           YOLOv8s
+          </td>
+          <td>
+           85,35 %
+          </td>
+          <td>
+           91,40 %
+          </td>
+         </tr>
+        </tbody>
+       </table>
+       <p class="note">
+        Les protocoles de classification diffèrent : le classifieur ML utilise notamment des crops de vérité terrain. Les scores ne constituent pas une comparaison de bout en bout équivalente.
+       </p>
+       <p class="note">
+        Source : rapport final du projet Image, tableau comparatif.
+       </p>
+      </div>
+     </div>
+    </article>
+    <article class="project">
+     <div class="meta">
+      02 / Recherche · Projet en cours
+     </div>
+     <h3>
+      Problèmes inverses.
+      <br/>
+      Reconstruction.
+     </h3>
+     <div class="project-grid">
+      <div class="media diagram">
+       <div class="schematic">
+        <span>
+         Mesures complexes
+        </span>
+        <b>
+         ↓
+        </b>
+        <span>
+         Modèle direct et adjoint
+        </span>
+        <b>
+         ↓
+        </b>
+        <span>
+         Reconstruction régularisée
+        </span>
+        <b>
+         ↓
+        </b>
+        <span>
+         Analyse des erreurs
+        </span>
+       </div>
+       <p class="note">
+        Schéma de principe, non expérimental.
+       </p>
+      </div>
+      <div class="info">
+       <h4>
+        Objectif
+       </h4>
+       <p>
+        Étudier la reconstruction de réflectance complexe à partir de mesures, en comparant plusieurs méthodes de régularisation.
+       </p>
+       <h4>
+        Méthodologie
+       </h4>
+       <p>
+        Tikhonov, variation totale isotrope, TV pondérée par gradients et TV-Bregman. Étude de la convergence, de l'erreur de reconstruction et du résidu de mesure.
+       </p>
+       <p class="note">
+        Projet en cours : les figures, résultats chiffrés et codes ne sont pas publiés dans cette version, dans l'attente de la validation de leur diffusion.
+       </p>
+      </div>
+     </div>
+    </article>
+    <article class="project">
+     <div class="meta">
+      03 / Vision appliquée
+     </div>
+     <h3>
+      Compteur
+      <br/>
+      Amphi.
+     </h3>
+     <div class="project-grid">
+      <div class="media diagram">
+       <div class="schematic">
+        <span>
+         Webcam / image importée
+        </span>
+        <b>
+         ↓
+        </b>
+        <span>
+         Détection de têtes / estimation de pose
+        </span>
+        <b>
+         ↓
+        </b>
+        <span>
+         Comptage · Sondage · Vote
+        </span>
+       </div>
+       <p class="note">
+        Schéma fonctionnel, sans images d'étudiants.
+       </p>
+      </div>
+      <div class="info">
+       <h4>
+        Objectif
+       </h4>
+       <p>
+        Assister les enseignants dans le comptage des personnes et l'organisation de sondages et de votes en amphithéâtre.
+       </p>
+       <h4>
+        Fonctionnalités
+       </h4>
+       <p>
+        Comptage des têtes, détection des mains levées et distinction des votes selon la main levée. L'application accepte une image importée ou une capture webcam.
+       </p>
+       <h4>
+        Technologies
+       </h4>
+       <p>
+        Python, OpenCV, YOLO, estimation de pose et interface Tkinter.
+       </p>
+       <p class="note">
+        Les images et données des étudiants ne sont pas diffusées. Les codes sources ne sont pas joints à cette version publique.
+       </p>
+      </div>
+     </div>
+    </article>
+   </section>
+   <section id="skills">
+    <div class="kicker">
+     03 / Compétences &amp; aspirations
+    </div>
+    <h2 class="section-title">
+     APPRENDRE.
+     <br/>
+     CONSTRUIRE.
+    </h2>
+    <p>
+     Mon objectif : évoluer en vision par ordinateur, traitement d’images et IA appliquée.
+    </p>
+    <div class="skills">
+     <span>
+      Python
+     </span>
+     <span>
+      MATLAB
+     </span>
+     <span>
+      PyTorch
+     </span>
+     <span>
+      OpenCV
+     </span>
+     <span>
+      Computer Vision
+     </span>
+     <span>
+      Deep Learning
+     </span>
+     <span>
+      Vision 3D
+     </span>
+     <span>
+      Régularisation
+     </span>
+    </div>
+   </section>
+  </main>
+  <footer class="contact" id="contact">
+   <div class="wrap">
+    <div class="kicker">
+     04 / Contact
+    </div>
+    <h2 class="section-title">
+     ÉCHANGEONS.
+    </h2>
+    <p>
+     Manal El Fettahi · Computer Vision &amp; IA
+    </p>
+    <a href="https://github.com/manalelf">
+     GitHub ↗
+    </a>
+   </div>
+  </footer>
+ </body>
+</html>
